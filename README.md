@@ -1,5 +1,9 @@
 # URL Shortener — Agentic Software Engineering Assessment
-**EY / Charles Schwab GCC — Agentic-Proficient Software Engineer Track**
+EY / Charles Schwab GCC — Agentic-Proficient Software Engineer Track AI-assisted development
+> (Claude) used throughout — requirement analysis, architecture design,
+> code generation, and documentation — with engineering judgment applied
+> at every decision point. All design decisions are documented in
+> `docs/EngineeringDecisions.md`.
 
 ---
 
@@ -10,7 +14,7 @@ agentic SDLC orchestration layer that governs the full engineering lifecycle —
 requirement analysis, planning, implementation, parallel testing + documentation,
 human approval gating, rollback, and reliability metrics.
 
-**Assessment track:** Agentic-Proficient Software Engineering  
+**Assessment track:** AI-Proficient Software Engineering  
 **Submitted by:** Charan
 
 ---
